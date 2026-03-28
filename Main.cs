@@ -102,7 +102,6 @@ namespace Rezz_Bases_Server
             }
         }
 
-
         private void CreateNewBase(Player player, ModuleDefinition module, Vector3 coords)
         {
             // Attempts to add to DB, if success then do logic
@@ -112,7 +111,6 @@ namespace Rezz_Bases_Server
         {
             // Attempts to add to DB, if success then do logic
         }
-
 
         private bool CheckBaseProximity(ModuleDefinition module, Vector3 coords)
         {
@@ -132,6 +130,7 @@ namespace Rezz_Bases_Server
             Debug.WriteLine("Proximity is clear");
             return true;
         }
+
 
     }
 }

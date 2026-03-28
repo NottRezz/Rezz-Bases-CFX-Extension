@@ -49,6 +49,19 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BaseObjects\BaseModule.cs" />
+    <Compile Include="BaseObjects\BasePermissions.cs" />
+    <Compile Include="BaseObjects\BaseZone.cs" />
+    <Compile Include="BaseObjects\ChairModule.cs" />
+    <Compile Include="BaseObjects\CoreModule.cs" />
+    <Compile Include="BaseObjects\DecorativeModule.cs" />
+    <Compile Include="BaseObjects\ModuleDefinition.cs" />
+    <Compile Include="BaseObjects\StorageModule.cs" />
+    <Compile Include="BaseObjects\TentModule.cs" />
+    <Compile Include="BaseObjects\WorkbenchModule.cs" />
+    <Compile Include="Config.cs" />
+    <Compile Include="CoreData.cs" />
+    <Compile Include="Enums\ModuleType.cs" />
     <Compile Include="Main.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
